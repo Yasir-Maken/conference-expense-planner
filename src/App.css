@@ -6,14 +6,14 @@
 
 .first_page {
   display: flex;
-  height: 100vh;
+  height: 100dvh;
   background-image: url("https://cdn.pixabay.com/photo/2018/07/05/14/45/conference-3518465_1280.jpg");
   background-size: cover;
   background-position: center;
   justify-content: center;
   align-items: center;
   color: white;
-  overflow: hidden; 
+  overflow: hidden;
   background-color: rgb(185, 186, 187);
   /* position: relative; */
 }
@@ -34,7 +34,7 @@
 }
 
 .get-started-btn {
-  background-color:#EFC16B;
+  background-color: #efc16b;
   /* color: white; */
   color: black;
   border: none;
@@ -55,12 +55,12 @@
 
 .main_event {
   display: flex;
-  width: 100vw;
-  height: 100vh;
+  width: 100dvw;
+  height: 100dvh;
   align-items: center;
-  justify-content: center;
+  justify-content: space-around;
   backdrop-filter: blur(7px);
-  gap: 100px;
+  /* gap: 6; */
   background-color: rgba(51, 61, 80, 0.7);
 }
 
@@ -68,7 +68,6 @@
   width: 800px;
   color: white;
   /* background-color: rgba(0,0,0,0.1); */
-
 }
 
 .aboutus_container {
@@ -82,8 +81,6 @@
 .aboutus_container p {
   font-size: 23px;
   font-weight: 700;
-  
-
 }
 
 .first_page_name_btn {
@@ -107,6 +104,7 @@
 .event-list-container {
   position: absolute;
   overflow-x: hidden;
+  display: none;
   top: 100vh;
   left: 0;
   width: 100%;
@@ -119,6 +117,7 @@
 }
 
 .event-list-container.visible {
+  display: block;
   top: 0;
 }
 
